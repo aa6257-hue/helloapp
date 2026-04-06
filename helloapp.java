@@ -1,5 +1,11 @@
 public class helloapp {
-public static void main (String[] args){
-System.out.println("hello world");
+public static void main (String[] args) {
+String name ;
+if (args.length > 0) {
+	name = args[0];
+} else {
+	name = "World";
+}
+System.out.println("Hello, " + name + "!" );
 }
 }
